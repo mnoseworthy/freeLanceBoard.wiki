@@ -38,3 +38,11 @@ If they resolve the conflict, they get the amount locked in the 'reviewers' acco
 
 Once the conflict is resolved, the worker and employer will be returned the amount's agreed upon through the review process and the contract is closed.
 
+# Technology
+
+## Freelance Board Platform
+The Freelance board platform will be built using Ethereum's Solidity language and Web3 API. The site itself will be built using a Node.js full-stack suite.
+
+
+## Work Coin (WORK)
+
