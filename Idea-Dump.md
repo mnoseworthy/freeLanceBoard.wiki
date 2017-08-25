@@ -1,0 +1,5 @@
+ - Reviewers will bid using a proof-of-stake algorithm. If they bid on a conflict and win, but cannot resolve the conflict, their bid is added to the conflict bounty and a new reviewer is brought on-board.
+ - Create a way for a worker to hire on sub-workers, to allow team-work
+ - When a contract enters a review, reviewers see all the conversations and data available in a contract as well as how much they will receive upon resolving the conflict.
+ - When an employer hires a worker, they deposit not only the full agreed-upon work amount, but also a % review-deposit that will only be used if a conflict arises
+ - The full review fee is the full % review-deposit, plus that same amount removed from the work pay-out. This ensures both parties suffer equally if they take the contract to the review stage.
