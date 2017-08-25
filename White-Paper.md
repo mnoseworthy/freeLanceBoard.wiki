@@ -18,5 +18,19 @@ Building a platform built on smart contacts has the potential to fix all these p
 
 # How it works
 
-Each contact will have an employer and a worker
+Employer creates a new job posting including a detailed description of the required work and the amount they're willing to pay to have it done.
+
+Freelancers bid on the job. Workers can bid any amount they see fit, above or below what the employer wanted to pay. Likely this will be based on the workers experience in the field. Each worker has a profile that should include their LinkedIn, portfolio website, etc.
+
+The employer chooses the worker. They then discuss the fine details of the required work, this gives the worker a chance to modify any sections of the contract that may cause issue.
+
+The employer deposits the full sum of the agreed upon work price, as well as a review-deposit, into the contract.
+
+The worker completes the work according to the agreed-upon contract. Potentially, some funds may be allocated to the worker's account inside the contract if both parties agreed upon mile-stone payouts.
+
+Once work is complete, the employer gets their review-deposit back and the full payment is transferred to the worker.
+
+If there is a conflict in any stage after work has commenced, the contract enters a review state. This causes the sum of the review-deposit, as well as the same amount subtracted from the work payout, to be stored in a 'reviewers' account in the contract.
+
+In the review state, the contract re-opens for bidding by reviewers. A reviewer gets access to all the submitted documents, terms of agreement and conversations between employer and worker. A reviewer can stake their tokens to say "I know I can resolve this issue". If they resolve the conflict, they get the amount 
 
