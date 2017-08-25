@@ -16,7 +16,7 @@ There is also distrust of the platforms bidding systems. Well established compan
 
 Building a platform built on smart contacts has the potential to fix all these problems. Blockchain technology is intrinsically transparent, preventing any foul-play from the platform perspective. Freelance Board // Work Coin provides a seamless solution to the distrust between worker and employer as well, and provides the highest available level of safety for both parties funds.
 
-# How it works
+# Contract Life-cycle
 
 Employer creates a new job posting including a detailed description of the required work and the amount they're willing to pay to have it done.
 
@@ -32,5 +32,9 @@ Once work is complete, the employer gets their review-deposit back and the full 
 
 If there is a conflict in any stage after work has commenced, the contract enters a review state. This causes the sum of the review-deposit, as well as the same amount subtracted from the work payout, to be stored in a 'reviewers' account in the contract.
 
-In the review state, the contract re-opens for bidding by reviewers. A reviewer gets access to all the submitted documents, terms of agreement and conversations between employer and worker. A reviewer can stake their tokens to say "I know I can resolve this issue". If they resolve the conflict, they get the amount 
+In the review state, the contract re-opens for bidding by reviewers. A reviewer gets access to all the submitted documents, terms of agreement and conversations between employer and worker. A reviewer can stake their tokens to say "I know I can resolve this issue". 
+
+If they resolve the conflict, they get the amount locked in the 'reviewers' account, as well as their stake back. If they fail to resolve the conflict, their stake is put into the reviewers account and it is once again opened for bidding by reviewers.
+
+Once the conflict is resolved, the worker and employer will be returned the amount's agreed upon through the review process and the contract is closed.
 
