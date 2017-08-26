@@ -41,8 +41,17 @@ Once the conflict is resolved, the worker and employer will be returned the amou
 # Technology
 
 ## Freelance Board Platform
-The Freelance board platform will be built using Ethereum's Solidity language and Web3 API. The site itself will be built using a Node.js full-stack suite.
+
+The Freelance board platform will be built using Ethereum's Solidity language. This ensures that it is built using already well-proven technology and has a large open-source community constantly checking it for security flaws and adding new features. The smart contracts written with Solidity execute on the Ethereum blockchain, providing full transparency and making the contracts immutable once any action is submitted. This immutability ensures that neither employer, worker or reviewer can tamper with submitted work or past conversations.
+
+The contracts also hold funds, and allocate them to the respective internal accounts until the contract is terminated. This heavily discourages foul play. 
+
+Ethereum's Web3 API allows a user to interact with contracts directly from their browser without having to ever put their private keys into a webpage. This of course puts a requirements on users that they have the Ethereum network running on their machine or access the site via the Mist browser or something similar. 
+
+The goal is to have user's authenticate via e-mail and provide 2 factor authentication, likely via google 2fac. This way, even if a user loses access to their private keys on their wallet they can still access the platform.
 
 
 ## Work Coin (WORK)
+
+Work Coin will be an ERC20 standard toke
 
